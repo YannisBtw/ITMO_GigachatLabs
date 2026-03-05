@@ -1,0 +1,1132 @@
+X:\python\ITMO\.venv\Scripts\python.exe X:\python\ITMO\GigachatLabs\lab_3\1.py
+Загружено 50000 записей из файла arxiv_embeddings202505211515.csv
+Колонки: ['article_id', 'submitter', 'authors', 'title', 'comments', 'journal_ref', 'doi', 'report_no', 'categories', 'main_category', 'other_categories', 'license', 'abstract', 'versions', 'authors_parsed', 'year', 'embedding_bge_m3']
+
+Первые 3 записи:
+     article_id  ...                                   embedding_bge_m3
+0  2410.08001v2  ...  [-0.034192476,0.0027259206,-0.060066868,0.0656...
+1  2410.11878v1  ...  [-0.019544592,-0.01143277,-0.008660777,-0.0037...
+2  2410.07991v3  ...  [-0.038861282,-0.028323896,-0.0030897523,0.035...
+
+[3 rows x 17 columns]
+Размер датасета: (50000, 17)
+
+Типы данных:
+article_id          object
+submitter           object
+authors             object
+title               object
+comments            object
+journal_ref         object
+doi                 object
+report_no           object
+categories          object
+main_category       object
+other_categories    object
+license             object
+abstract            object
+versions            object
+authors_parsed      object
+year                 int64
+embedding_bge_m3    object
+dtype: object
+
+Проверка пропущенных значений:
+article_id              0
+submitter            9197
+authors                 0
+title                   0
+comments            23907
+journal_ref         43700
+doi                 43125
+report_no           47991
+categories              0
+main_category           0
+other_categories     6907
+license              9363
+abstract                0
+versions             9197
+authors_parsed       9197
+year                    0
+embedding_bge_m3        0
+dtype: int64
+
+Статистика по основным категориям (доли):
+main_category
+Artificial Intelligence                    0.26888
+Machine Learning                           0.19056
+Computation and Language                   0.08438
+Computer Vision and Pattern Recognition    0.07646
+cs.LG                                      0.04206
+cs.CL                                      0.03158
+cs.CV                                      0.03120
+Robotics                                   0.03062
+cs.AI                                      0.02846
+Neural and Evolutionary Computing          0.01468
+Information Retrieval                      0.01280
+Computers and Society                      0.01190
+Cryptography and Security                  0.01002
+Logic in Computer Science                  0.00984
+Human-Computer Interaction                 0.00928
+Computer Science and Game Theory           0.00718
+cs.RO                                      0.00688
+Multiagent Systems                         0.00672
+Software Engineering                       0.00618
+Databases                                  0.00584
+Name: proportion, dtype: float64
+
+Подготовлено 1000 документов
+Пример документа:
+Название: A Strong Baseline for Domain Adaptation and Generalization in Medical
+  Imaging
+Аннотация:   This work provides a strong baseline for the problem of multi-source
+multi-target domain adaptati
+{'category': 'Computer Vision and Pattern Recognition', 'year': 2019, 'arxiv_id': '1904.01638'}
+Размерность эмбеддинга: 1024
+
+Создание векторного хранилища...
+Векторное хранилище успешно создано!
+
+Результаты поиска по запросу 'машинное обучение и нейронные сети':
+
+1. Название: Make (Nearly) Every Neural Network Better: Generating Neural Network
+  Ensembles by Weight Parameter Resampling
+Аннотация:   Deep Neural Networks (DNNs) have become increasingly popular in c...
+   Метаданные: {'arxiv_id': '1807.00847', 'category': 'Machine Learning', 'year': 2018}
+
+2. Название: Robust Learning via Ensemble Density Propagation in Deep Neural Networks
+Аннотация:   Learning in uncertain, noisy, or adversarial environments is a challenging
+task for deep neural networks...
+   Метаданные: {'category': 'Machine Learning', 'year': 2021, 'arxiv_id': '2111.05953'}
+
+3. Название: ML-Leaks: Model and Data Independent Membership Inference Attacks and
+  Defenses on Machine Learning Models
+Аннотация:   Machine learning (ML) has become a core component of many real-world
+...
+   Метаданные: {'year': 2018, 'arxiv_id': '1806.01246', 'category': 'Cryptography and Security'}
+================================================================================
+Topic: NLP
+Query: transformer models for natural language processing
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.8157
+Название: Using Language Models to Disambiguate Lexical Choices in Translation
+Аннотация: In translation, a concept represented by a single word in a source language
+can have multiple variations in a  ...
+Metadata: {'year': 2024, 'category': 'cs.CL', 'arxiv_id': '2411.05781v1'}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.8157
+Название: Using Language Models to Disambiguate Lexical Choices in Translation
+Аннотация: In translation, a concept represented by a single word in a source language
+can have multiple variations in a  ...
+Metadata: {'year': 2024, 'category': 'cs.CL', 'arxiv_id': '2411.05781v1'}
+
+2. score = 0.8161
+Название: Charformer: Fast Character Transformers via Gradient-based Subword
+  Tokenization
+Аннотация:   State-of-the-art models in natural language processing rely on separate rigid
+subword tokenizat ...
+Metadata: {'category': 'Computation and Language', 'arxiv_id': '2106.12672', 'year': 2022}
+
+3. score = 0.8189
+Название: In Context Learning and Reasoning for Symbolic Regression with Large Language Models
+Аннотация: Large Language Models (LLMs) are transformer-based machine learning models
+that have shown rem ...
+Metadata: {'arxiv_id': '2410.17448v1', 'year': 2024, 'category': 'cs.CL'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.8157
+Название: Using Language Models to Disambiguate Lexical Choices in Translation
+Аннотация: In translation, a concept represented by a single word in a source language
+can have multiple variations in a  ...
+Metadata: {'year': 2024, 'arxiv_id': '2411.05781v1', 'category': 'cs.CL'}
+
+2. score = 0.8161
+Название: Charformer: Fast Character Transformers via Gradient-based Subword
+  Tokenization
+Аннотация:   State-of-the-art models in natural language processing rely on separate rigid
+subword tokenizat ...
+Metadata: {'category': 'Computation and Language', 'year': 2022, 'arxiv_id': '2106.12672'}
+
+3. score = 0.8189
+Название: In Context Learning and Reasoning for Symbolic Regression with Large Language Models
+Аннотация: Large Language Models (LLMs) are transformer-based machine learning models
+that have shown rem ...
+Metadata: {'category': 'cs.CL', 'year': 2024, 'arxiv_id': '2410.17448v1'}
+
+4. score = 0.8249
+Название: Structural Pre-training for Dialogue Comprehension
+Аннотация:   Pre-trained language models (PrLMs) have demonstrated superior performance
+due to their strong ability to learn universal lang ...
+Metadata: {'arxiv_id': '2105.10956', 'year': 2021, 'category': 'Computation and Language'}
+
+5. score = 0.8315
+Название: Prevent the Language Model from being Overconfident in Neural Machine
+  Translation
+Аннотация:   The Neural Machine Translation (NMT) model is essentially a joint language
+model conditioned  ...
+Metadata: {'arxiv_id': '2105.11098', 'category': 'Computation and Language', 'year': 2021}
+
+
+================================================================================
+Topic: Graph Neural Networks
+Query: graph neural networks for representation learning
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.7363
+Название: Strongly Topology-preserving GNNs for Brain Graph Super-resolution
+Аннотация: Brain graph super-resolution (SR) is an under-explored yet highly relevant
+task in network neuroscience. It circ ...
+Metadata: {'year': 2024, 'arxiv_id': '2411.02525v1', 'category': 'cs.LG'}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.7363
+Название: Strongly Topology-preserving GNNs for Brain Graph Super-resolution
+Аннотация: Brain graph super-resolution (SR) is an under-explored yet highly relevant
+task in network neuroscience. It circ ...
+Metadata: {'arxiv_id': '2411.02525v1', 'year': 2024, 'category': 'cs.LG'}
+
+2. score = 0.7673
+Название: Distributed Optimization of Graph Convolutional Network using Subgraph
+  Variance
+Аннотация:   In recent years, Graph Convolutional Networks (GCNs) have achieved great
+success in learning fr ...
+Metadata: {'arxiv_id': '2110.02987', 'category': 'Machine Learning', 'year': 2021}
+
+3. score = 0.7877
+Название: A Novel Regularized Principal Graph Learning Framework on Explicit Graph
+  Representation
+Аннотация:   Many scientific datasets are of high dimension, and the analysis usually
+requires visua ...
+Metadata: {'arxiv_id': '1512.02752', 'year': 2016, 'category': 'Artificial Intelligence'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.7363
+Название: Strongly Topology-preserving GNNs for Brain Graph Super-resolution
+Аннотация: Brain graph super-resolution (SR) is an under-explored yet highly relevant
+task in network neuroscience. It circ ...
+Metadata: {'arxiv_id': '2411.02525v1', 'year': 2024, 'category': 'cs.LG'}
+
+2. score = 0.7673
+Название: Distributed Optimization of Graph Convolutional Network using Subgraph
+  Variance
+Аннотация:   In recent years, Graph Convolutional Networks (GCNs) have achieved great
+success in learning fr ...
+Metadata: {'year': 2021, 'category': 'Machine Learning', 'arxiv_id': '2110.02987'}
+
+3. score = 0.7877
+Название: A Novel Regularized Principal Graph Learning Framework on Explicit Graph
+  Representation
+Аннотация:   Many scientific datasets are of high dimension, and the analysis usually
+requires visua ...
+Metadata: {'category': 'Artificial Intelligence', 'year': 2016, 'arxiv_id': '1512.02752'}
+
+4. score = 0.7910
+Название: Adaptive Label Smoothing To Regularize Large-Scale Graph Training
+Аннотация:   Graph neural networks (GNNs), which learn the node representations by
+recursively aggregating information from  ...
+Metadata: {'category': 'Machine Learning', 'year': 2021, 'arxiv_id': '2108.13555'}
+
+5. score = 0.7985
+Название: IV-GNN : Interval Valued Data Handling Using Graph Neural Network
+Аннотация:   Graph Neural Network (GNN) is a powerful tool to perform standard machine
+learning on graphs. To have a Euclide ...
+Metadata: {'category': 'Machine Learning', 'arxiv_id': '2111.09194', 'year': 2021}
+
+
+================================================================================
+Topic: Computer Vision
+Query: convolutional neural networks for image classification
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.7462
+Название: Non-linear Convolution Filters for CNN-based Learning
+Аннотация:   During the last years, Convolutional Neural Networks (CNNs) have achieved
+state-of-the-art performance in image classificat ...
+Metadata: {'category': 'Computer Vision and Pattern Recognition', 'year': 2017, 'arxiv_id': '1708.07038'}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.7462
+Название: Non-linear Convolution Filters for CNN-based Learning
+Аннотация:   During the last years, Convolutional Neural Networks (CNNs) have achieved
+state-of-the-art performance in image classificat ...
+Metadata: {'category': 'Computer Vision and Pattern Recognition', 'year': 2017, 'arxiv_id': '1708.07038'}
+
+2. score = 0.7494
+Название: A trainable monogenic ConvNet layer robust in front of large contrast
+  changes in image classification
+Аннотация:   Convolutional Neural Networks (ConvNets) at present achieve remarkable
+pe ...
+Metadata: {'year': 2021, 'arxiv_id': '2109.06926', 'category': 'Computer Vision and Pattern Recognition'}
+
+3. score = 0.7982
+Название: Fast Deep Learning for Automatic Modulation Classification
+Аннотация:   In this work, we investigate the feasibility and effectiveness of employing
+deep learning algorithms for automatic rec ...
+Metadata: {'category': 'Signal Processing', 'year': 2019, 'arxiv_id': '1901.05850'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.7462
+Название: Non-linear Convolution Filters for CNN-based Learning
+Аннотация:   During the last years, Convolutional Neural Networks (CNNs) have achieved
+state-of-the-art performance in image classificat ...
+Metadata: {'year': 2017, 'arxiv_id': '1708.07038', 'category': 'Computer Vision and Pattern Recognition'}
+
+2. score = 0.7494
+Название: A trainable monogenic ConvNet layer robust in front of large contrast
+  changes in image classification
+Аннотация:   Convolutional Neural Networks (ConvNets) at present achieve remarkable
+pe ...
+Metadata: {'category': 'Computer Vision and Pattern Recognition', 'year': 2021, 'arxiv_id': '2109.06926'}
+
+3. score = 0.7982
+Название: Fast Deep Learning for Automatic Modulation Classification
+Аннотация:   In this work, we investigate the feasibility and effectiveness of employing
+deep learning algorithms for automatic rec ...
+Metadata: {'year': 2019, 'arxiv_id': '1901.05850', 'category': 'Signal Processing'}
+
+4. score = 0.8385
+Название: Joint Estimation of Image Representations and their Lie Invariants
+Аннотация:   Images encode both the state of the world and its content. The former is
+useful for tasks such as planning and ...
+Metadata: {'arxiv_id': '2012.02903', 'category': 'Artificial Intelligence', 'year': 2020}
+
+5. score = 0.8432
+Название: Exploiting Invariance in Training Deep Neural Networks
+Аннотация:   Inspired by two basic mechanisms in animal visual systems, we introduce a
+feature transform technique that imposes invaria ...
+Metadata: {'year': 2021, 'arxiv_id': '2103.16634', 'category': 'Computer Vision and Pattern Recognition'}
+
+
+================================================================================
+Topic: Optimization
+Query: gradient-based optimization methods for neural networks
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.7754
+Название: Derivation of effective gradient flow equations and dynamical truncation of training data in Deep Learning
+Аннотация: We derive explicit equations governing the cumulative biases and weights ...
+Metadata: {'year': 2025, 'arxiv_id': '2501.07400v1', 'category': 'cs.LG'}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.7754
+Название: Derivation of effective gradient flow equations and dynamical truncation of training data in Deep Learning
+Аннотация: We derive explicit equations governing the cumulative biases and weights ...
+Metadata: {'year': 2025, 'arxiv_id': '2501.07400v1', 'category': 'cs.LG'}
+
+2. score = 0.7854
+Название: Equilibrium Learning in Combinatorial Auctions: Computing Approximate
+  Bayesian Nash Equilibria via Pseudogradient Dynamics
+Аннотация:   Applications of combinatorial auctions (CA) as marke ...
+Metadata: {'category': 'Computer Science and Game Theory', 'year': 2021, 'arxiv_id': '2101.11946'}
+
+3. score = 0.7923
+Название: Distributed Optimization of Graph Convolutional Network using Subgraph
+  Variance
+Аннотация:   In recent years, Graph Convolutional Networks (GCNs) have achieved great
+success in learning fr ...
+Metadata: {'arxiv_id': '2110.02987', 'year': 2021, 'category': 'Machine Learning'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.7754
+Название: Derivation of effective gradient flow equations and dynamical truncation of training data in Deep Learning
+Аннотация: We derive explicit equations governing the cumulative biases and weights ...
+Metadata: {'arxiv_id': '2501.07400v1', 'year': 2025, 'category': 'cs.LG'}
+
+2. score = 0.7854
+Название: Equilibrium Learning in Combinatorial Auctions: Computing Approximate
+  Bayesian Nash Equilibria via Pseudogradient Dynamics
+Аннотация:   Applications of combinatorial auctions (CA) as marke ...
+Metadata: {'category': 'Computer Science and Game Theory', 'year': 2021, 'arxiv_id': '2101.11946'}
+
+3. score = 0.7923
+Название: Distributed Optimization of Graph Convolutional Network using Subgraph
+  Variance
+Аннотация:   In recent years, Graph Convolutional Networks (GCNs) have achieved great
+success in learning fr ...
+Metadata: {'year': 2021, 'category': 'Machine Learning', 'arxiv_id': '2110.02987'}
+
+4. score = 0.8003
+Название: Learning Gradient Descent: Better Generalization and Longer Horizons
+Аннотация:   Training deep neural networks is a highly nontrivial task, involving
+carefully selecting appropriate trainin ...
+Metadata: {'category': 'Machine Learning', 'arxiv_id': '1703.03633', 'year': 2017}
+
+5. score = 0.8165
+Название: Distributed Variational Bayesian Algorithms Over Sensor Networks
+Аннотация:   Distributed inference/estimation in Bayesian framework in the context of
+sensor networks has recently received m ...
+Metadata: {'year': 2020, 'arxiv_id': '2011.13600', 'category': 'Machine Learning'}
+
+
+================================================================================
+Topic: Mathematics
+Query: analytical methods for solving differential equations
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.7499
+Название: A Neuro-Symbolic Method for Solving Differential and Functional
+  Equations
+Аннотация:   When neural networks are used to solve differential equations, they usually
+produce solutions in the  ...
+Metadata: {'arxiv_id': '2011.02415', 'category': 'Machine Learning', 'year': 2020}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.7499
+Название: A Neuro-Symbolic Method for Solving Differential and Functional
+  Equations
+Аннотация:   When neural networks are used to solve differential equations, they usually
+produce solutions in the  ...
+Metadata: {'arxiv_id': '2011.02415', 'category': 'Machine Learning', 'year': 2020}
+
+2. score = 0.8876
+Название: Discovering Diverse Solutions in Deep Reinforcement Learning by
+  Maximizing State-Action-Based Mutual Information
+Аннотация:   Reinforcement learning algorithms are typically limited to lea ...
+Metadata: {'category': 'Machine Learning', 'year': 2022, 'arxiv_id': '2103.07084'}
+
+3. score = 0.8907
+Название: Equilibrium Learning in Combinatorial Auctions: Computing Approximate
+  Bayesian Nash Equilibria via Pseudogradient Dynamics
+Аннотация:   Applications of combinatorial auctions (CA) as marke ...
+Metadata: {'arxiv_id': '2101.11946', 'category': 'Computer Science and Game Theory', 'year': 2021}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.7499
+Название: A Neuro-Symbolic Method for Solving Differential and Functional
+  Equations
+Аннотация:   When neural networks are used to solve differential equations, they usually
+produce solutions in the  ...
+Metadata: {'arxiv_id': '2011.02415', 'year': 2020, 'category': 'Machine Learning'}
+
+2. score = 0.8876
+Название: Discovering Diverse Solutions in Deep Reinforcement Learning by
+  Maximizing State-Action-Based Mutual Information
+Аннотация:   Reinforcement learning algorithms are typically limited to lea ...
+Metadata: {'category': 'Machine Learning', 'arxiv_id': '2103.07084', 'year': 2022}
+
+3. score = 0.8907
+Название: Equilibrium Learning in Combinatorial Auctions: Computing Approximate
+  Bayesian Nash Equilibria via Pseudogradient Dynamics
+Аннотация:   Applications of combinatorial auctions (CA) as marke ...
+Metadata: {'category': 'Computer Science and Game Theory', 'year': 2021, 'arxiv_id': '2101.11946'}
+
+4. score = 0.8917
+Название: Towards Domain-Agnostic Contrastive Learning
+Аннотация:   Despite recent success, most contrastive self-supervised learning methods are
+domain-specific, relying heavily on data augmentation  ...
+Metadata: {'year': 2021, 'arxiv_id': '2011.04419', 'category': 'Machine Learning'}
+
+5. score = 0.8940
+Название: A Bayesian Approach for Medical Inquiry and Disease Inference in
+  Automated Differential Diagnosis
+Аннотация:   We propose a Bayesian approach for both medical inquiry and disease
+inference ...
+Metadata: {'arxiv_id': '2110.08393', 'year': 2021, 'category': 'Artificial Intelligence'}
+
+
+================================================================================
+Topic: Quantum Computing
+Query: quantum algorithms and quantum circuits
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.8726
+Название: Quantum Architecture Search via Deep Reinforcement Learning
+Аннотация:   Recent advances in quantum computing have drawn considerable attention to
+building realistic application for and usin ...
+Metadata: {'category': 'Quantum Physics', 'year': 2021, 'arxiv_id': '2104.07715'}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.8726
+Название: Quantum Architecture Search via Deep Reinforcement Learning
+Аннотация:   Recent advances in quantum computing have drawn considerable attention to
+building realistic application for and usin ...
+Metadata: {'arxiv_id': '2104.07715', 'category': 'Quantum Physics', 'year': 2021}
+
+2. score = 0.8763
+Название: An Evaluation of Structural Parameters for Probabilistic Reasoning:
+  Results on Benchmark Circuits
+Аннотация:   Many algorithms for processing probabilistic networks are dependent on the
+to ...
+Metadata: {'arxiv_id': '1302.3576', 'year': 2013, 'category': 'Artificial Intelligence'}
+
+3. score = 0.8968
+Название: Reachability Deficits in Quantum Approximate Optimization
+Аннотация:   The quantum approximate optimization algorithm (QAOA) has rapidly become a
+cornerstone of contemporary quantum algorith ...
+Metadata: {'category': 'Quantum Physics', 'year': 2020, 'arxiv_id': '1906.11259'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.8726
+Название: Quantum Architecture Search via Deep Reinforcement Learning
+Аннотация:   Recent advances in quantum computing have drawn considerable attention to
+building realistic application for and usin ...
+Metadata: {'category': 'Quantum Physics', 'year': 2021, 'arxiv_id': '2104.07715'}
+
+2. score = 0.8763
+Название: An Evaluation of Structural Parameters for Probabilistic Reasoning:
+  Results on Benchmark Circuits
+Аннотация:   Many algorithms for processing probabilistic networks are dependent on the
+to ...
+Metadata: {'arxiv_id': '1302.3576', 'category': 'Artificial Intelligence', 'year': 2013}
+
+3. score = 0.8968
+Название: Reachability Deficits in Quantum Approximate Optimization
+Аннотация:   The quantum approximate optimization algorithm (QAOA) has rapidly become a
+cornerstone of contemporary quantum algorith ...
+Metadata: {'arxiv_id': '1906.11259', 'year': 2020, 'category': 'Quantum Physics'}
+
+4. score = 0.9370
+Название: On Symbolically Encoding the Behavior of Random Forests
+Аннотация:   Recent work has shown that the input-output behavior of some machine learning
+systems can be captured symbolically using  ...
+Metadata: {'arxiv_id': '2007.01493', 'year': 2020, 'category': 'Artificial Intelligence'}
+
+5. score = 0.9588
+Название: Accelerated Methods for Deep Reinforcement Learning
+Аннотация:   Deep reinforcement learning (RL) has achieved many recent successes, yet
+experiment turn-around time remains a key bottleneck ...
+Metadata: {'year': 2019, 'category': 'Machine Learning', 'arxiv_id': '1803.02811'}
+
+
+================================================================================
+Topic: Reinforcement Learning
+Query: reinforcement learning algorithms and policy optimization
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.5772
+Название: An Optimal Online Method of Selecting Source Policies for Reinforcement
+  Learning
+Аннотация:   Transfer learning significantly accelerates the reinforcement learning
+process by exploiting r ...
+Metadata: {'category': 'Artificial Intelligence', 'arxiv_id': '1709.08201', 'year': 2017}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.5772
+Название: An Optimal Online Method of Selecting Source Policies for Reinforcement
+  Learning
+Аннотация:   Transfer learning significantly accelerates the reinforcement learning
+process by exploiting r ...
+Metadata: {'year': 2017, 'category': 'Artificial Intelligence', 'arxiv_id': '1709.08201'}
+
+2. score = 0.6557
+Название: Guided Meta-Policy Search
+Аннотация:   Reinforcement learning (RL) algorithms have demonstrated promising results on
+complex tasks, yet often require impractical numbers of samples since the ...
+Metadata: {'year': 2020, 'arxiv_id': '1904.00956', 'category': 'Machine Learning'}
+
+3. score = 0.6701
+Название: Reinforcement learning to learn quantum states for Heisenberg scaling accuracy
+Аннотация: Learning quantum states is a crucial task for realizing the potential of
+quantum information technol ...
+Metadata: {'year': 2024, 'arxiv_id': '2412.02334v1', 'category': 'quant-ph'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.5772
+Название: An Optimal Online Method of Selecting Source Policies for Reinforcement
+  Learning
+Аннотация:   Transfer learning significantly accelerates the reinforcement learning
+process by exploiting r ...
+Metadata: {'category': 'Artificial Intelligence', 'arxiv_id': '1709.08201', 'year': 2017}
+
+2. score = 0.6557
+Название: Guided Meta-Policy Search
+Аннотация:   Reinforcement learning (RL) algorithms have demonstrated promising results on
+complex tasks, yet often require impractical numbers of samples since the ...
+Metadata: {'category': 'Machine Learning', 'arxiv_id': '1904.00956', 'year': 2020}
+
+3. score = 0.6701
+Название: Reinforcement learning to learn quantum states for Heisenberg scaling accuracy
+Аннотация: Learning quantum states is a crucial task for realizing the potential of
+quantum information technol ...
+Metadata: {'category': 'quant-ph', 'arxiv_id': '2412.02334v1', 'year': 2024}
+
+4. score = 0.6720
+Название: Leveraging Reinforcement Learning Techniques for Effective Policy
+  Adoption and Validation
+Аннотация:   Rewards and punishments in different forms are pervasive and present in a
+wide variet ...
+Metadata: {'year': 2019, 'arxiv_id': '1906.09340', 'category': 'Machine Learning'}
+
+5. score = 0.6784
+Название: Deep reinforcement learning driven inspection and maintenance planning
+  under incomplete information and constraints
+Аннотация:   Determination of inspection and maintenance policies for mi ...
+Metadata: {'year': 2020, 'category': 'Artificial Intelligence', 'arxiv_id': '2007.01380'}
+
+
+================================================================================
+Topic: Generative Models
+Query: variational autoencoders and generative adversarial networks
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+k = 1
+
+1. score = 0.8100
+Название: A variational autoencoder approach for choice set generation and
+  implicit perception of alternatives in choice modeling
+Аннотация:   This paper derives the generalized extreme value (GEV)  ...
+Metadata: {'arxiv_id': '2106.13319', 'category': 'Artificial Intelligence', 'year': 2021}
+
+
+--------------------------------------------------------------------------------
+k = 3
+
+1. score = 0.8100
+Название: A variational autoencoder approach for choice set generation and
+  implicit perception of alternatives in choice modeling
+Аннотация:   This paper derives the generalized extreme value (GEV)  ...
+Metadata: {'year': 2021, 'arxiv_id': '2106.13319', 'category': 'Artificial Intelligence'}
+
+2. score = 0.8259
+Название: CoDeGAN: Contrastive Disentanglement for Generative Adversarial Network
+Аннотация:   Disentanglement, a critical concern in interpretable machine learning, has
+also garnered significant atte ...
+Metadata: {'category': 'Computer Vision and Pattern Recognition', 'arxiv_id': '2103.03636', 'year': 2024}
+
+3. score = 0.8690
+Название: Relational Data Synthesis using Generative Adversarial Networks: A
+  Design Space Exploration
+Аннотация:   The proliferation of big data has brought an urgent demand for
+privacy-preserving d ...
+Metadata: {'arxiv_id': '2008.12763', 'year': 2020, 'category': 'Databases'}
+
+
+--------------------------------------------------------------------------------
+k = 5
+
+1. score = 0.8100
+Название: A variational autoencoder approach for choice set generation and
+  implicit perception of alternatives in choice modeling
+Аннотация:   This paper derives the generalized extreme value (GEV)  ...
+Metadata: {'arxiv_id': '2106.13319', 'year': 2021, 'category': 'Artificial Intelligence'}
+
+2. score = 0.8259
+Название: CoDeGAN: Contrastive Disentanglement for Generative Adversarial Network
+Аннотация:   Disentanglement, a critical concern in interpretable machine learning, has
+also garnered significant atte ...
+Metadata: {'arxiv_id': '2103.03636', 'year': 2024, 'category': 'Computer Vision and Pattern Recognition'}
+
+3. score = 0.8690
+Название: Relational Data Synthesis using Generative Adversarial Networks: A
+  Design Space Exploration
+Аннотация:   The proliferation of big data has brought an urgent demand for
+privacy-preserving d ...
+Metadata: {'year': 2020, 'category': 'Databases', 'arxiv_id': '2008.12763'}
+
+4. score = 0.8943
+Название: Training GANs with Stronger Augmentations via Contrastive Discriminator
+Аннотация:   Recent works in Generative Adversarial Networks (GANs) are actively
+revisiting various data augmentation  ...
+Metadata: {'category': 'Machine Learning', 'arxiv_id': '2103.09742', 'year': 2021}
+
+5. score = 0.9028
+Название: Using Conditional Generative Adversarial Networks to Reduce the Effects
+  of Latency in Robotic Telesurgery
+Аннотация:   The introduction of surgical robots brought about advancements in sur ...
+Metadata: {'category': 'Computer Vision and Pattern Recognition', 'year': 2020, 'arxiv_id': '2010.11704'}
+
+
+Найдено документов: 5
+
+Документ 1:
+Название: Learning Gradient Descent: Better Generalization and Longer Horizons
+Аннотация:   Training deep neural networks is a highly nontrivial task,...
+
+Документ 2:
+Название: Neural Photometry-guided Visual Attribute Transfer
+Аннотация:   We present a deep learning-based method for propagating spatially-varying
+vi...
+
+Документ 3:
+Название: Empowering Backbone Models for Visual Text Generation with Input Granularity Control and Glyph-Aware Training
+Аннотация: Diffusion-based tex...
+
+Документ 4:
+Название: Make (Nearly) Every Neural Network Better: Generating Neural Network
+  Ensembles by Weight Parameter Resampling
+Аннотация:   Deep Neural Net...
+
+Документ 5:
+Название: Places: An Image Database for Deep Scene Understanding
+Аннотация:   The rise of multi-million-item dataset initiatives has enabled data-hung...
+Сравнение результатов поиска:
+
+=== Similarity Search ===
+1. Название: Introduction to the iDian
+Аннотация:   The iDian (previously named as the Operation Agent ...
+2. Название: Controlled Natural Languages and Default Reasoning
+Аннотация:   Controlled natural languag...
+3. Название: Bridging between Cognitive Processing Signals and Linguistic Features
+  via a Unified Atte...
+
+=== MMR Search ===
+1. Название: Introduction to the iDian
+Аннотация:   The iDian (previously named as the Operation Agent ...
+2. Название: Handling owl:sameAs via Rewriting
+Аннотация:   Rewriting is widely used to optimise owl:sa...
+3. Название: In Context Learning and Reasoning for Symbolic Regression with Large Language Models
+Аннот...
+
+=== lambda_mult = 0.0 ===
+1. Название: Introduction to the iDian
+Аннотация:   The iDian (previously named as ...
+2. Название: In Context Learning and Reasoning for Symbolic Regression with Large L...
+3. Название: Machine-Assisted Script Curation
+Аннотация:   We describe Machine-Aide...
+
+=== lambda_mult = 0.5 ===
+1. Название: Introduction to the iDian
+Аннотация:   The iDian (previously named as ...
+2. Название: Handling owl:sameAs via Rewriting
+Аннотация:   Rewriting is widely use...
+3. Название: In Context Learning and Reasoning for Symbolic Regression with Large L...
+
+=== lambda_mult = 1.0 ===
+1. Название: Introduction to the iDian
+Аннотация:   The iDian (previously named as ...
+2. Название: Controlled Natural Languages and Default Reasoning
+Аннотация:   Contro...
+3. Название: Bridging between Cognitive Processing Signals and Linguistic Features
+...
+Ответ модели: Машинное обучение — это область искусственного интеллекта, где алгоритмы самостоятельно обучаются выявлять закономерности и принимать решения на основе данных без явного программирования каждого шага.
+Пример форматированного контекста:
+[Документ 1]
+Название: Make (Nearly) Every Neural Network Better: Generating Neural Network
+  Ensembles by Weight Parameter Resampling
+Аннотация:   Deep Neural Networks (DNNs) have become increasingly popular in computer
+vision, natural language processing, and other areas. However, training and
+fine-tuning a deep learning model is computationally intensive and
+time-consuming. We propose a new method to improve the performance of nearly
+every model including pre-trained models. The proposed meth...
+=== Тестирование RAG-системы ===
+
+Вопрос 1: Какие методы машинного обучения используются для обработки изображений?
+--------------------------------------------------------------------------------
+Ответ: Для обработки изображений в представленных статьях используется несколько методов машинного обучения:
+
+### [Документ 1]: **Image Retrieval Methods in the Dissimilarity Space**
+- Методы глубокого обучения (Deep Learning).
+- Метод обучения классификатора с максимальным зазором (Max-Margin Classifier).
+- Использование ограничения нормы L2 для весов классификатора вместе с потерей разрыва (Hinge Loss).
+- Применение преобразования дисимметрии (Dichotomy Transformation) для проецирования признаков в пространство различий.
+
+### [Документ 2]: **Joint Estimation of Image Representations and their Lie Invariants**
+- Вероятностный метод главных компонент (Probabilistic Principal Component Analysis — PPCA).
+- Вариационный подход для моделирования латентных распределений (Variational Approximation).
+- Линейная гауссова условная вероятность распределения для анализа линейной структуры изображения.
+- Нелинейное вероятностное PCA для нелинейных представлений изображений.
+- Моделирование динамики изображений с помощью групп Ли (Lie Group Structure).
+
+### [Документ 3]: **RegionCLIP: Region-based Language-Image Pretraining**
+- Контрастивное обучение на основе пар изображение-текст (Contrastive Language-Image Pre-training — CLIP).
+- Претренировка визуальных представлений региона изображения совместно с текстом (Region-Text Alignment).
+- Иерархическое сопоставление регионов изображения с шаблонами заголовков.
+
+### [Документ 4]: **Revisiting the Integration of Convolution and Attention for Vision Backbone**
+- Сверточные сети (Convolutional Networks — CNNs).
+- Многоуровневое само-внимание (Multi-Head Self-Attention — MHSA).
+- Параллельное использование сверток и внимания на разных уровнях детализации.
+- Гибридная архитектура Grid-and-Slot Representation для объединения локальных и глобальных особенностей изображения.
+
+### [Документ 5]: **Neural Photometry-guided Visual Attribute Transfer**
+- Глубокие нейронные сети для перевода изображения в изображение (Supervised Image-to-Image Translation Framework).
+- Алгоритм передачи атрибутов изображения (Visual Material Attributes Propagation).
+- Обучение с использованием специально разработанной политики аугментации данных.
+
+Эти подходы охватывают широкий спектр технологий от классических методов до современных архитектур глубоких сетей, демонстрируя разнообразие используемых техник в обработке изображений.
+
+Вопрос 2: Расскажи о применении трансформеров в обработке естественного языка
+--------------------------------------------------------------------------------
+Ответ: Трансформеры активно применяются в различных областях обработки естественного языка благодаря своей способности эффективно обрабатывать последовательности символов большой длины и учитывать контекст каждого элемента.
+
+### Применение трансформеров в научных статьях:
+
+#### [Документ 1]: **Charformer — быстрая обработка текста через градиентное обучение субслов**
+- Авторы предлагают новый подход, основанный на обучении токенизации субслов непосредственно внутри модели (Charformer).
+- В отличие от традиционных методов, где токенизация выполняется заранее, Charformer автоматически формирует латентные представления субслов во время обучения.
+- Преимущества подхода включают значительное повышение скорости работы моделей на уровне байтов (+28–100%) при сохранении качества, сравнимого с обычными методами токенизации.
+
+#### [Документ 3]: **Использование языковых моделей для разрешения лексической многозначности при переводе**
+- Трансформеры используются для анализа контекстуальных особенностей перевода, помогая выбрать наиболее подходящее значение слова среди нескольких возможных вариантов.
+- Модель, основанная на GPT-4, достигает точности до 85%, демонстрируя потенциал современных больших языковых моделей в разрешении лексической неопределенности.
+
+#### [Документ 5]: **Проекция сущностей через машинный перевод для кросс-лингвистического распознавания именованных объектов**
+- Использование системы машинного перевода позволяет проектировать аннотированные сущности с одного языка на другой.
+- Предложенный метод улучшает результаты распознавания именованных объектов в пяти языках, включая армянский, достигая новых показателей эффективности.
+
+Таким образом, трансформеры демонстрируют свою эффективность в широком спектре задач НЛП, включая обработку текста на уровне символов, разрешение лексической многозначности и кросс-лингвистическое сопоставление именованных сущностей.
+
+Вопрос 3: Какие существуют подходы к обучению нейронных сетей?
+--------------------------------------------------------------------------------
+Ответ: Из представленных документов можно выделить следующие основные подходы к обучению нейронных сетей:
+
+### 1. Методы постоянного обучения (Continual Learning):
+**Статья:** [Документ 1]: _A Meta-Learned Neuron model for Continual Learning_
+- **Цель**: Обучение новых знаний без забывания ранее изученного материала.
+- **Методология**: Замена стандартных нейронов мета-обученными моделями, оптимизированными для минимизации катастрофического вмешательства между различными наборами данных.
+
+---
+
+### 2. Автоматическое обучение градиента (Learning Gradient Descent):
+**Статья:** [Документ 2]: _Learning Gradient Descent: Better Generalization and Longer Horizons_
+- **Цель**: Оптимизация процесса подбора алгоритмов обучения и настройки гиперпараметров автоматически.
+- **Методология**: Использование глубокого обучения для изучения ландшафта функции потерь и оптимизации её методом градиентного спуска.
+
+---
+
+### 3. Перенос обучения (Transfer Learning):
+**Статья:** [Документ 3]: _Transfer learning for time series classification_
+- **Цель**: Улучшение производительности моделей классификации временных рядов путём переноса весов от предварительно обученных сетей.
+- **Методология**: Предварительное обучение сети на одном наборе данных, последующая дообработка на другом наборе данных с использованием динамического выравнивания времени (Dynamic Time Warping).
+
+---
+
+### 4. Генерация ансамблей нейронных сетей (Generating Neural Network Ensembles):
+**Статья:** [Документ 4]: _Make (Nearly) Every Neural Network Better: Generating Neural Network Ensembles by Weight Parameter Resampling_
+- **Цель**: Повышение точности глубоких нейронных сетей через создание ансамбля, где параметры модели переопределяются согласно вероятностному распределению значений параметров.
+- **Методология**: Создание ансамбля путем перераспределения параметров после завершения основного этапа обучения.
+
+---
+
+### 5. Байесовский подход к плотности распространения (Bayesian Estimation and Variational Inference):
+**Статья:** [Документ 5]: _Robust Learning via Ensemble Density Propagation in Deep Neural Networks_
+- **Цель**: Устойчивое обучение в условиях шума и атак на сеть.
+- **Методология**: Применение байесовского подхода для оценки плотностей распределения слоев сети и распространения моментов вариационного распределения вероятности через слои сети.
+
+Таким образом, каждый документ представляет уникальный подход к решению проблем, связанных с обучением нейронных сетей, включая непрерывное обучение, автоматизацию поиска оптимальных настроек, перенос уже полученных знаний, повышение устойчивости к шуму и использование методов байесовской статистики.
+
+
+=== Эксперимент 1: RAG-система на разных темах ===
+
+================================================================================
+Вопрос 1: Какие задачи обработки естественного языка решаются с помощью трансформеров?
+--------------------------------------------------------------------------------
+Ответ:
+На основе представленного контекста, конкретная информация о типичных задачах обработки естественного языка (NLP), решаемых с использованием моделей-трансформеров, отсутствует.
+
+Однако из документа [Документ 3]:
+- Описывается **Charformer** — новая архитектура трансформационной модели, способной автоматически изучать представления на уровне символов и блоков слов (подслов).
+- Подчеркивается, что эта модель превосходит базовые подходы на байтовом уровне и часто достигает результатов, сопоставимых или даже превосходящих традиционные методы на основе токенов-подслов.
+
+Таким образом, хотя конкретные задачи NLP прямо не указаны, можно заключить, что данная модель используется для повышения качества выполнения общих задач NLP (например, синтаксический разбор, семантическое понимание, классификация текста и другие подобные задачи).
+
+Другие статьи не содержат прямой информации о применении трансформеров к решению конкретных задач обработки естественного языка.
+
+================================================================================
+Вопрос 2: Как трансформеры используются для языкового моделирования?
+--------------------------------------------------------------------------------
+Ответ:
+Из представленных документов ясно следующее:
+
+1. **Charformer** — этот подход демонстрирует использование глубокого трансформера модели, который интегрирует модуль градиентной субсловарной токенизации (GBST). В результате создается система, работающая непосредственно на уровне байтов текста, позволяющая значительно повысить скорость обработки больших объемов данных без существенной потери качества [Документ 2].
+
+2. **Language Hooks** — данная работа представляет собой новую парадигму расширения возможностей языковых моделей через включение внешних инструментов. Языковые хуки позволяют декуплировать использование конкретных инструментов от основного языка модели, повышая гибкость и адаптируемость системы к новым заданиям [Документ 4].
+
+Таким образом, данные исследования показывают, что современные трансформеры активно применяются в различных аспектах языкового моделирования, включая обработку естественного языка, создание эффективных алгоритмов токенизации и расширение функциональных возможностей моделей путем интеграции внешних ресурсов.
+
+================================================================================
+Вопрос 3: Какие архитектуры сверточных нейронных сетей применяются для классификации изображений?
+--------------------------------------------------------------------------------
+Ответ:
+Из представленных документов наиболее релевантной является статья [Документ 2]:
+
+**Non-linear Convolution Filters for CNN-based Learning**
+
+- Авторы: Georgios Zoumpourlis et al.
+- Год публикации: 2017
+
+### Применяемые архитектуры:
+1. **Стандартная линейная архитектура свёрточных слоев**: Типичная структура современных CNN, использующая стандартные свёртки (linear convolutions).
+
+2. **Нелинейный подход**: Предлагается расширить стандартный метод сверток добавлением нелинейности через квадратичные формы (квадратичные ядра Volterra). В эксперименте проверяется комбинация линейных и нелинейных фильтров в слоях свертки.
+
+Эти подходы тестируются на популярных датасетах — CIFAR-10 и CIFAR-100.
+
+Другие документы либо рассматривают другие аспекты анализа изображений (например, локализацию аномалий или сегментацию медицинских изображений), либо вообще относятся к другим типам архитектур (циклические преобразования, гипервекторное представление последовательностей).
+
+Таким образом, применительно к задаче классификации изображений упомянуты следующие методы:
+- Стандартные свёрточные слои.
+- Нелинейные фильтры на основе квадратичных форм Volterra.
+
+================================================================================
+Вопрос 4: Как методы data augmentation помогают обучать модели компьютерного зрения?
+--------------------------------------------------------------------------------
+Ответ:
+Методы data augmentation играют ключевую роль в обучении моделей компьютерного зрения, способствуя улучшению качества и эффективности обучения. Рассмотрим основные аспекты влияния методов data augmentation на обучение моделей на основе анализа представленных статей:
+
+### [Документ 3]: Роль аннотированных наборов данных в развитии глубокого обучения
+**Основные выводы:**
+- Высококачественные размеченные наборы данных остаются важнейшим фактором успеха в разработке глубоких нейронных сетей.
+- Хотя существуют попытки использовать синтетические данные, реальные аннотированные данные продолжают оставаться необходимыми для повышения производительности моделей.
+- Несмотря на прогресс в оптимизации процессов обучения и создании синтетических данных, получение реальных аннотированных данных остается критически важным компонентом развития моделей компьютерного зрения.
+
+---
+
+### Влияние data augmentation на производительность моделей
+Data augmentation помогает увеличить разнообразие тренировочных данных, уменьшая проблему переобучения и улучшая обобщающую способность моделей. Это особенно важно в ситуациях, когда доступный объем данных ограничен. Методы data augmentation позволяют искусственно расширить набор данных путем применения различных преобразований изображений, таких как поворот, масштабирование, сдвиг, изменение яркости и контрастности, применение шума и другие техники.
+
+Таким образом, data augmentation способствует следующим улучшениям:
+- Повышение устойчивости модели к вариациям входных данных.
+- Снижение риска переобучения благодаря увеличению разнообразия тренировочного набора.
+- Улучшение точности классификации и обнаружения объектов.
+
+Эти результаты подтверждают важность и эффективность применения методов data augmentation в процессе обучения моделей компьютерного зрения.
+
+================================================================================
+Вопрос 5: Для каких задач применяются графовые нейронные сети?
+--------------------------------------------------------------------------------
+Ответ:
+Графовые нейронные сети (GNN) применяются для различных задач согласно представленным статьям:
+
+### [Документ 1]:
+**Задача:** Повышение разрешения мозговых графов
+**Применение:** Нейронаука — выявление признаков заболеваний мозга (например, болезни Альцгеймера), обработка сложных топологических особенностей графа (хабы, клики).
+
+---
+
+### [Документ 2]:
+**Задача:** Обработка интервал-значимых данных в графах
+**Применение:** Машинное обучение на графиках с неопределёнными значениями вершин, классификация графов.
+
+---
+
+### [Документ 3]:
+**Задача:** Снижение задержки связи в роботизированной телехирургии
+**Применение:** Компьютерное зрение и распознавание инструментов робота на изображениях.
+
+---
+
+### [Документ 4]:
+**Задача:** Распределённое обучение графовых свёрточных сетей
+**Применение:** Оптимизация процесса тренировки больших графов путём уменьшения коммуникационных затрат между процессорами.
+
+---
+
+### [Документ 5]:
+**Задача:** Улучшение качества работы ГНС через диффузионную конволюцию
+**Применение:** Задачи классификации и кластеризации на графах, улучшение производительности моделей машинного обучения на графовых структурах.
+
+Таким образом, GNN находят применение в широком спектре областей, включая медицину, обработку изображений, оптимизацию вычислительных процессов и моделирование графовых данных.
+
+================================================================================
+Вопрос 6: В чем состоит принцип message passing в графовых нейронных сетях?
+--------------------------------------------------------------------------------
+Ответ:
+Принцип **message passing** («передача сообщений») в графовых нейронных сетях заключается в следующем:
+
+### Основные аспекты message passing:
+
+1. **Обмен информацией между узлами графа**:
+Каждый узел передает информацию своим соседям через ребра графа, формируя таким образом локальные представления узлов. Эта процедура повторяется несколько раз, позволяя распространять информацию на большее расстояние от исходного узла.
+
+2. **Адаптация структуры графа**:
+Метод учитывает топологию графа, включая структуру связей между узлами. Благодаря этому возможно учитывать пространственную близость узлов и особенности взаимодействия внутри сети.
+
+3. **Использование агрегационных функций**:
+На каждом этапе передаются и объединяются признаки соседних узлов, после чего обновляются атрибуты текущего узла. Этот процесс может включать операции суммирования, усреднения или другие формы агрегирования признаков соседей.
+
+### Примеры реализации принципа message passing:
+
+- **Graph Convolutional Networks (GCNs)** используют свертки на основе граней (ребер) графа для распространения информации между узлами.
+- **Diffusion Graph Convolution (GDC)** [Документ 1], который улучшает традиционную передачу сообщений путем учета диффузии по графу, охватывая больше уровней связи.
+- **Proactive Message Passing (PMP)** [Документ 4], применяемый в специализированных структурах типа "memory factor networks" для повышения эффективности вычислений и надежности передачи информации.
+
+Таким образом, message passing позволяет эффективно обрабатывать данные, представленные в виде графа, обеспечивая распространение и интеграцию полезной информации между взаимосвязанными элементами системы.
+
+================================================================================
+Вопрос 7: В каких прикладных сценариях используются алгоритмы обучения с подкреплением?
+--------------------------------------------------------------------------------
+Ответ:
+Алгоритмы обучения с подкреплением применяются в различных прикладных сценариях согласно представленным статьям:
+
+### [Документ 1]: **Guided Meta-Policy Search**
+- Сценарий: непрерывное управление робототехническими системами и другие контрольные задачи высокой сложности, где требуются адаптивные стратегии решения новых задач через мета-обучение.
+
+### [Документ 2]: **Reinforcement Learning with Feedback Graphs**
+- Сценарий: обучение агентов принимать оптимальные решения в динамических средах, таких как роботы, навигационные системы и автономные транспортные средства, особенно когда доступна дополнительная обратная связь от датчиков окружающей среды.
+
+### [Документ 3]: **Transfer Learning for Prosthetics Using Imitation Learning**
+- Сценарий: создание персонализированных протезов конечностей, адаптируемых к разным людям и условиям ходьбы, используя методы переноса знаний и имитационного обучения.
+
+### [Документ 4]: **Policy-Aware Model Learning for Policy Gradient Methods**
+- Сценарий: улучшение методов моделирования динамики среды в рамках модельно-ориентированного подхода к обучению с подкреплением, способствующего повышению эффективности планировщиков политики.
+
+### [Документ 5]: **On the Importance of Hyperparameter Optimization for Model-based Reinforcement Learning**
+- Сценарий: автоматизация выбора гиперпараметров для повышения производительности и стабильности алгоритмов модельно-ориентированного обучения с подкреплением в реальных приложениях.
+
+Таким образом, алгоритмы обучения с подкреплением активно применяются в следующих областях:
+- Робототехника и непрерывный контроль
+- Биомедицинские технологии (протезирование)
+- Оптимальное принятие решений в сложных динамических системах
+- Автоматизированное проектирование моделей и гиперпараметрическая настройка для достижения высоких результатов в практических применениях.
+
+================================================================================
+Вопрос 8: Чем отличаются value-based и policy-based подходы в обучении с подкреплением?
+--------------------------------------------------------------------------------
+Ответ:
+Информация для ответа на этот вопрос отсутствует в представленном контексте научных статей.
+
+================================================================================
+Вопрос 9: Чем вариационные автоэнкодеры отличаются от генеративно-состязательных сетей?
+--------------------------------------------------------------------------------
+Ответ:
+Информация о различиях между вариационными автоэнкодерами (VAE) и генеративно-состязательными сетями (GAN) отсутствует в представленном контексте.
+
+================================================================================
+Вопрос 10: Какие задачи решаются при помощи диффузионных моделей?
+--------------------------------------------------------------------------------
+Ответ:
+Диффузионные модели применяются для решения следующих задач согласно представленным статьям:
+
+### [Документ 1]:
+- **Синтез изображений** — генерация высококачественных изображений, соответствующих заданной цели или нескольким целям одновременно.
+- **Оптимизация целевых вознаграждений** — подбор образцов из распределения, соответствующего целевой функции вознаграждения.
+- **Многокритериальная оптимизация** — решение задач с несколькими противоречивыми целями.
+- **Чёрный ящик оптимизации** — применение метода последовательного Монте-Карло для работы с черными ящиками.
+
+---
+
+### [Документ 2]:
+- **Генерация изображений без руководства**: Диффузионная модель генерирует изображения высокого качества даже без дополнительной классификации и методов руководства.
+- **Улучшение производительности процесса вывода**: Метод основан на уточнении начального шума для повышения эффективности обработки изображений.
+
+---
+
+### [Документ 3]:
+- **Создание синтетических наборов данных**: Синтетические данные используются для замены реальных наборов данных, сохраняя качество выполнения задач машинного обучения.
+- **Формирование контролируемого синтаксиса и структуры**: Создание качественных синтетических данных в формате таблиц, программного кода и инструментальных данных.
+
+---
+
+### [Документ 4]:
+- **Проектирование ДНК и белков**: Генерация стабильных белковых и нуклеотидных последовательностей, подходящих для конкретных практических целей (например, устойчивость белка).
+- **Обратное проектирование белка**: Задача получения последовательности аминокислот, соответствующей определённой структуре белка.
+
+---
+
+### [Документ 5]:
+- **Реставрация культурного наследия**: Восстановление повреждённых трёхмерных объектов культурных ценностей посредством реконструкции облаков точек.
+
+Таким образом, диффузионные модели активно используются для синтеза изображений, создания синтетических данных, проектирования молекул и реставрации археологических артефактов.
+
+
+=== Эксперимент 2: сравнение similarity и MMR в RAG ===
+
+Вопрос: Расскажи о применении трансформеров в обработке естественного языка
+--------------------------------------------------------------------------------
+Ответ c similarity-поиском:
+
+Трансформеры активно применяются в различных областях обработки естественного языка (NLP), включая создание моделей языкового понимания, перевода, анализа текста и многого другого. Рассмотрим несколько примеров из представленного контекста научных статей:
+
+### **Charformer** — Быстрые модели с градиентной сегментацией символов
+- В статье [«Charformer: Fast Character Transformers via Gradient-based Subword Tokenization»](https://arxiv.org/abs/2106.12672) авторы предлагают новую архитектуру на основе трансформера, называемую Charformer. Эта модель интегрирует модуль градиентной сегментирования субслов (GBST), который автоматически учится представлять символы на уровне байтов. Это позволяет эффективно обрабатывать данные и значительно ускоряет обучение и выполнение моделей по сравнению с традиционными подходами, сохраняя высокое качество работы.
+
+### Применение трансформеров в машинном переводе
+- Статья [«Entity Projection via Machine Translation for Cross-Lingual NER»](https://arxiv.org/abs/1909.05356) описывает использование системы машинного перевода на основе трансформеров для улучшения методов аннотирования именованных сущностей между разными языками. Авторы показывают, что последовательное применение машинного перевода улучшает результаты распознавания именованных сущностей в нескольких языках.
+
+### Анализ акустической коммуникации животных
+- В работе [«Cetacean Translation Initiative: a roadmap to deciphering the communication of sperm whales»](https://arxiv.org/abs/2104.08614) ученые предполагают, что методы глубокого обучения, основанные на трансформерах, будут ключевыми инструментами для расшифровки сложных коммуникационных сигналов кашалотов и других китообразных. Они подчеркивают потенциал трансформационной архитектуры для изучения биологической коммуникации.
+
+Таким образом, трансформеры играют важную роль в современных методах обработки естественного языка благодаря своей способности анализировать контекст, масштабироваться до больших объемов данных и поддерживать высокую производительность.
+
+--------------------------------------------------------------------------------
+
+Ответ c MMR-поиском:
+
+Трансформеры широко применяются в области обработки естественного языка благодаря своей способности эффективно обрабатывать последовательности текста и выявлять контекстуальные зависимости между словами. Рассмотрим несколько ключевых применений, основанных на представленных статьях:
+
+### [Документ 1]: **Charformer — быстрое обучение через байтовый уровень**
+
+**Что делает:**
+- В статье представлен новый подход к обучению моделей обработки естественного языка (NLP), который позволяет обучаться непосредственно на уровне символов (байтов).
+- Модель **Charformer** интегрирует модуль **Gradient-Based Subword Tokenization (GBST)** и учится автоматически выделять латентные субсловные представления прямо во время тренировки модели.
+- Такой подход улучшает производительность традиционных байтовых и субтоксичных моделей до уровня традиционного токенизированного подхода, одновременно ускоряя обработку на 28–100%.
+
+**Ключевые преимущества:**
+- Гибкость адаптации к новым данным и языкам.
+- Более быстрая обработка и меньшая зависимость от предварительно заданной токенизации.
+- Поддержка нескольких языков и устойчивая работа даже с шумными наборами данных.
+
+---
+
+### [Документ 3]: **GPT-2 и векторно-символические архитектуры**
+
+**Что исследуется:**
+- Эта статья изучает архитектуру декодера GPT-2 сквозь призму векторно-символических архитектур (VSA).
+- Исследователи показывают, что GPT-2 обрабатывает линейные признаки посредством почти ортогонального связывания и объединения векторов, аналогичных механизмам VSAs.
+- Эти механизмы помогают объяснить значительную долю весов нейронной сети и обеспечивают понимание принципов работы современных трансформационных моделей.
+
+**Основные выводы:**
+- Исследование демонстрирует связь между механиками работы современных трансформеров и концепциями VSA, предлагая новые перспективы для понимания внутренних процессов крупных языковых моделей.
+
+---
+
+### Общий вывод:
+
+Применение трансформеров в NLP продолжает расширяться благодаря их универсальности и эффективности. Модели типа Charformer предлагают уникальные подходы к решению проблем масштабирования и ускорения обработки больших объемов текста, сохраняя высокое качество результатов. С другой стороны, исследования вроде тех, проводимых над GPT-2, позволяют глубже понимать внутренние процессы сложных архитектур, открывая пути для дальнейшего совершенствования технологий машинного перевода, анализа семантики и генерации текста.
+
+=== Эксперимент 3: RAG с фильтрацией по категории cs.CL (Computation and Language) ===
+
+Вопрос: Какие методы используются для предобработки текстовых данных в NLP?
+--------------------------------------------------------------------------------
+Информация о методах предобработки текстовых данных в Natural Language Processing (NLP) отсутствует в представленном контексте.
+
+Process finished with exit code 0
